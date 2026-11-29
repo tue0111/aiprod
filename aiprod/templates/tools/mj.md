@@ -9,6 +9,8 @@ Luật dùng:
 - Các đơn vị cùng nhóm dùng `--sref` là ảnh đầu tiên đã duyệt của nhóm, `--sw 100`.
 - Ảnh tham chiếu người đưa là để lấy bố cục, không lấy màu/style. Màu và style luôn theo style đã duyệt.
 - Không đổi màu khi đang sửa lỗi vật lý.
+- Cổ phục: ghi đúng tên kiểu áo (vd áo dài cổ cao tay chẽn, tứ thân, yếm) và loại kiểu lai bằng `--no` (hanfu, kimono, torii…). Một phim một thế giới văn hoá.
+- Ảnh định làm I2V: ưu tiên có yếu tố động tự nhiên (mưa, gió, nước, khói, hơi nước) và chừa khoảng trống cho máy chạy.
 
 Runbook:
 1. Gõ prompt bằng JS: native setter trên `textarea` + dispatch sự kiện `input`, rồi bấm Return ở một thao tác riêng (gõ phím thật hay timeout).
